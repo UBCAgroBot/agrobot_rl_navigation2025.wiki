@@ -1,0 +1,4 @@
+- make sure that all pre-commits pass before submitting a pull request
+- please have descriptive names for commits
+- when working on a PR, make sure to name the branch IS-{issue_number}_{descriptive_name}. i.e. IS-10_added_curvature_trajectory_generation
+- use rebase methodology instead of merging
